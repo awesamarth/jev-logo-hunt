@@ -4,6 +4,8 @@ Finds the hidden [TypeSafe](https://typesafe.ai) logo in [@prodnotgod's puzzle](
 
 ![found](found.png)
 
+![code](code.png)
+
 ## How it works
 
 1. **Box on 12 tiles.** The puzzle is split into 12 overlapping tiles, and each is enlarged 3× so the ~20px icons are readable. One Jev request per tile, in parallel, asks for a `box` around "the icon with the same shape as `logo`", with the real logo passed in as a reference image.
